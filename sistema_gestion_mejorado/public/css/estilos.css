@@ -1,0 +1,155 @@
+:root {
+    --primary: #0d6efd;
+    --primary-dark: #0b5ed7;
+    --dark: #1a1d29;
+}
+
+html, body {
+    height: 100%;
+    font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    flex: 1 0 auto;
+}
+
+.fondo-login {
+    background: linear-gradient(135deg, #1a1d29 0%, #2d3748 50%, #1a365d 100%);
+    background-attachment: fixed;
+}
+
+.fondo-login::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient(circle at 20% 50%, rgba(13, 110, 253, 0.08) 0%, transparent 50%),
+                      radial-gradient(circle at 80% 80%, rgba(13, 202, 240, 0.06) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.fondo-login .container {
+    position: relative;
+    z-index: 1;
+}
+
+.card {
+    border-radius: 16px;
+    transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.stat-card {
+    transition: all 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+}
+
+.btn-icon {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+}
+
+.empty-state-icon {
+    font-size: 4rem;
+    color: #dee2e6;
+}
+
+.letter-spacing {
+    letter-spacing: 0.5px;
+}
+
+.table th {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    letter-spacing: 0.8px;
+    color: #6c757d;
+    border-bottom-width: 1px;
+}
+
+.table td {
+    vertical-align: middle;
+    padding-top: 0.875rem;
+    padding-bottom: 0.875rem;
+}
+
+.badge {
+    font-weight: 500;
+    letter-spacing: 0.3px;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.12);
+}
+
+.input-group-text {
+    border-color: #dee2e6;
+}
+
+.form-control, .form-select {
+    border-color: #dee2e6;
+}
+
+.alert {
+    border-radius: 12px;
+    border: none;
+}
+
+.alert-success {
+    background-color: rgba(25, 135, 84, 0.1);
+    color: #146c43;
+}
+
+.alert-danger {
+    background-color: rgba(220, 53, 69, 0.1);
+    color: #a71d2a;
+}
+
+.dropdown-menu {
+    border-radius: 12px;
+}
+
+.logo-icon {
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover .logo-icon {
+    transform: rotate(10deg) scale(1.05);
+}
+
+footer {
+    flex-shrink: 0;
+}
+
+@media (max-width: 576px) {
+    .stat-icon {
+        width: 40px;
+        height: 40px;
+    }
+    .stat-icon i {
+        font-size: 1.25rem !important;
+    }
+}
